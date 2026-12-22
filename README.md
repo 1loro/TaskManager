@@ -36,13 +36,9 @@ Los cambios se guardan en `server/tasks.json`.
 
 ## Qué practica
 
-- **Retrofit** con funciones `suspend` y kotlinx.serialization.
+
 - **Corrutinas** con `viewModelScope.launch`.
 - **MVVM + LiveData**, con estados de carga, error y éxito.
 - **Navigation Compose** con rutas tipadas y argumentos.
 - **ConstraintLayout** para Compose, sin `Column` ni `Row`.
 
-## targetSdk 36
-
-Desde `targetSdk 37`, Android 17 exige pedir el permiso `ACCESS_LOCAL_NETWORK` para acceder a la red local,
-y `10.0.2.2` cuenta como red local. Con 36 no hace falta.
