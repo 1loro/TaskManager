@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Gestor de tareas</string>
+
+    <string name="title_task_list">Mis tareas</string>
+    <string name="title_task_detail">Detalle de la tarea</string>
+    <string name="title_new_task">Nueva tarea</string>
+    <string name="title_edit_task">Editar tarea</string>
+
+    <string name="back">Volver</string>
+    <string name="refresh">Actualizar</string>
+    <string name="retry">Reintentar</string>
+    <string name="add_task">Agregar tarea</string>
+    <string name="save">Guardar</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="mark_completed">Marcar como completada</string>
+    <string name="mark_pending">Marcar como pendiente</string>
+
+    <string name="progress_summary">Completadas: %1$d de %2$d</string>
+    <string name="empty_tasks">Todavía no hay tareas</string>
+    <string name="task_not_found">Esta tarea ya no existe</string>
+    <string name="status_completed">Completada, prioridad: %1$s</string>
+    <string name="status_pending">Pendiente, prioridad: %1$s</string>
+    <string name="no_description">Sin descripción</string>
+
+    <string name="field_title">Título</string>
+    <string name="field_description">Descripción</string>
+    <string name="field_priority">Prioridad</string>
+    <string name="error_empty_title">Escribe un título</string>
+
+    <string name="priority_low">Baja</string>
+    <string name="priority_medium">Media</string>
+    <string name="priority_high">Alta</string>
+
+    <string name="delete_confirmation">¿Eliminar esta tarea?</string>
+    <string name="error_load">No se pudieron cargar las tareas. ¿Está encendido el servidor?</string>
+    <string name="error_action">No se pudo guardar el cambio</string>
+</resources>

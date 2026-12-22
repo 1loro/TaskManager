@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Aprender corrutinas",
+    "description": "Practicar launch y funciones suspend con viewModelScope.",
+    "priority": "HIGH",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Repasar ConstraintLayout",
+    "description": "Armar un formulario con referencias y márgenes.",
+    "priority": "MEDIUM",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Comprar café",
+    "description": "",
+    "priority": "LOW",
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "tarea test test",
+    "description": "",
+    "priority": "MEDIUM",
+    "completed": false
+  }
+]
